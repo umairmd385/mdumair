@@ -1124,8 +1124,12 @@ details p {
     padding: 15px;
   }
 
+  .terminalbar {
+    flex-wrap: wrap;
+  }
+
   .terminal-caption {
-    display: none;
+    width: 100%;
   }
 
   .footer {
@@ -1537,7 +1541,12 @@ h1 {
   color: var(--bg);
 }
 
-.contact .button:hover {
+.contact button.button-secondary {
+  background: transparent;
+}
+
+.contact .button:hover,
+.contact button.button-secondary:hover {
   color: var(--accent);
   background: var(--bg);
 }

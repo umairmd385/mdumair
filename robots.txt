@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://umairmd385.github.io/mdumair/sitemap.xml
+Sitemap: https://mdumair.corecloudops.com/sitemap.xml

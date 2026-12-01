@@ -28,24 +28,12 @@ Or start the included Compose service with `docker compose up --build`; it is av
 - Conceptual, step-by-step architecture flow simulations.
 - A fixed-command portfolio terminal. It does not provide shell access.
 
-## Deploy to GitHub Pages
+## Deployment
 
-The site is configured for `https://umairmd385.github.io/mdumair/`, served from the `umairmd385/mdumair` repository.
+The live site is `https://mdumair.corecloudops.com/`, hosted on Vercel from the `main` branch of `umairmd385/mdumair`. Pushing to `main` is expected to redeploy it.
 
-1. Push to the `main` branch.
-2. In the repository, open Settings → Pages and deploy from the `main` branch, root folder.
-
-Everything committed to that repository is public, including this README.
-
-To use another address, replace `https://umairmd385.github.io/mdumair/` in `index.html`, `robots.txt` and `sitemap.xml`.
-
-## Deploy to Vercel with analytics
-
-1. At vercel.com, add a new project and import the `umairmd385/mdumair` repository. Choose the "Other" framework preset, with no build command.
-2. In the project, open Analytics and select Enable, then redeploy.
-3. If Vercel becomes the main address, replace the GitHub Pages address in `index.html`, `robots.txt` and `sitemap.xml` with the Vercel address.
-
-`index.html` loads `/_vercel/insights/script.js`. If the dashboard shows a different script path for the project, use that one.
+- Web Analytics must stay enabled in the Vercel project. `index.html` loads `/_vercel/insights/script.js`.
+- To use another address, replace `https://mdumair.corecloudops.com/` in `index.html`, `robots.txt` and `sitemap.xml`.
 
 ## Other static hosts
 
