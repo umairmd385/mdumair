@@ -42,6 +42,16 @@
         document.head.appendChild(analytics);
       }
     </script>
+    <script>
+      // Vercel Speed Insights. The script only exists on Vercel, so other hosts skip it.
+      if (!/(\.github\.io|^localhost|^127\.0\.0\.1)$/.test(window.location.hostname)) {
+        window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+        var speedInsights = document.createElement('script');
+        speedInsights.defer = true;
+        speedInsights.src = '/_vercel/speed-insights/script.js';
+        document.head.appendChild(speedInsights);
+      }
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
