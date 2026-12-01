@@ -30,15 +30,22 @@ Or start the included Compose service with `docker compose up --build`; it is av
 
 ## Deploy to GitHub Pages
 
-The site is configured for `https://umairmd385.github.io/`.
+The site is configured for `https://umairmd385.github.io/mdumair/`, served from the `umairmd385/mdumair` repository.
 
-1. Create a public GitHub repository named `umairmd385.github.io`.
-2. Push this folder to its `main` branch.
-3. In the repository, open Settings → Pages and deploy from the `main` branch, root folder.
+1. Push to the `main` branch.
+2. In the repository, open Settings → Pages and deploy from the `main` branch, root folder.
 
 Everything committed to that repository is public, including this README.
 
-To use another address, replace `https://umairmd385.github.io/` in `index.html`, `robots.txt` and `sitemap.xml`. `404.html` assumes the site is served from the domain root.
+To use another address, replace `https://umairmd385.github.io/mdumair/` in `index.html`, `robots.txt` and `sitemap.xml`.
+
+## Deploy to Vercel with analytics
+
+1. At vercel.com, add a new project and import the `umairmd385/mdumair` repository. Choose the "Other" framework preset, with no build command.
+2. In the project, open Analytics and select Enable, then redeploy.
+3. If Vercel becomes the main address, replace the GitHub Pages address in `index.html`, `robots.txt` and `sitemap.xml` with the Vercel address.
+
+`index.html` loads `/_vercel/insights/script.js`. If the dashboard shows a different script path for the project, use that one.
 
 ## Other static hosts
 

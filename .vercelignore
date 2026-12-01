@@ -1,0 +1,14 @@
+.claude
+.claude-flow
+.swarm
+.superpowers
+graphify-out
+*.db
+*.db-shm
+*.db-wal
+.env*
+Dockerfile
+docker-compose.yaml
+nginx.conf
+.dockerignore
+README.md
