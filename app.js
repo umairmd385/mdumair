@@ -149,11 +149,12 @@ runButton.addEventListener('click', () => {
 renderFlow();
 
 const responses = {
-  help: 'Commands: whoami, skills, projects, experience, contact, clear',
+  help: 'Commands: whoami, skills, projects, experience, availability, contact, clear',
   whoami: 'Md Umair — DevOps & Cloud Engineer with 4+ years of experience across AWS, Azure and Huawei Cloud.',
   skills: 'AWS, Azure, Huawei Cloud, Kubernetes, Terraform, GitOps, CI/CD, observability, Linux and cloud security.',
   projects: 'Docker Secret Operator | node-watchdog | Oasis production EKS platform | Libertum multi-tenant SaaS',
   experience: 'Antier Solutions — DevOps Engineer (May 2024–present). Arcis AI India — Junior Software Infrastructure Engineer (June 2022–January 2024).',
+  availability: 'Preferred: India and the GCC. Open worldwide. Notice period: 30 days.',
   contact: 'Email: md.umair7335@gmail.com | LinkedIn: mdumair-devops | GitHub: umairmd385',
 };
 const output = select('#output');

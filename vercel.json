@@ -4,6 +4,7 @@
     {
       "source": "/(.*)",
       "headers": [
+        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'sha256-XO6PzjHAZJvg70Ej7ut26HHkIdg8cGHGX5Xrgf98DHc='; style-src 'self' https://fonts.googleapis.com 'sha256-I0AVyj/dpRAk8G1e9jnmiHoShaB5SYSjhEDBQ8ZIY1A='; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'" },
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
       ]

@@ -4,10 +4,10 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0b1017">
-    <meta name="description" content="DevOps and Cloud Engineer open to DevOps, SRE and Platform Engineering roles in the GCC region. AWS, Azure, Kubernetes, Terraform and GitOps.">
+    <meta name="description" content="DevOps and Cloud Engineer open to DevOps, SRE and Platform roles in India, the GCC and worldwide. AWS, Azure, Kubernetes, Terraform and GitOps.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Md Umair | DevOps &amp; Cloud Engineer · AWS, Kubernetes, Terraform">
-    <meta property="og:description" content="DevOps and Cloud Engineer open to DevOps, SRE and Platform Engineering roles in the GCC region. AWS, Azure, Kubernetes, Terraform and GitOps.">
+    <meta property="og:description" content="DevOps and Cloud Engineer open to DevOps, SRE and Platform roles in India, the GCC and worldwide. AWS, Azure, Kubernetes, Terraform and GitOps.">
     <meta property="og:url" content="https://mdumair.corecloudops.com/">
     <meta property="og:site_name" content="Md Umair">
     <meta property="og:image" content="https://mdumair.corecloudops.com/og-image.png">
@@ -22,32 +22,20 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <script>
-      try {
-        var saved = localStorage.getItem('portfolio-theme');
-        if (saved !== 'midnight' && saved !== 'arctic') saved = window.matchMedia('(prefers-color-scheme: light)').matches ? 'arctic' : 'midnight';
-        document.documentElement.dataset.theme = saved;
-      } catch (error) {}
-    </script>
+    <script src="theme.js"></script>
     <link rel="stylesheet" href="style.css">
     <script src="app.js" defer></script>
     <script src="infra.js" defer></script>
-    <script>
-      // Vercel Web Analytics. The script only exists on Vercel, so other hosts skip it.
-      if (!/(\.github\.io|^localhost|^127\.0\.0\.1)$/.test(window.location.hostname)) {
-        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-        var analytics = document.createElement('script');
-        analytics.defer = true;
-        analytics.src = '/_vercel/insights/script.js';
-        document.head.appendChild(analytics);
-      }
-    </script>
+    <script src="analytics.js" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Md Umair",
         "jobTitle": "DevOps & Cloud Engineer",
+        "worksFor": { "@type": "Organization", "name": "Antier Solutions Pvt. Ltd." },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Rajiv Gandhi Proudyogiki Vishwavidyalaya" },
+        "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "AWS Certified Solutions Architect – Associate" },
         "url": "https://mdumair.corecloudops.com/",
         "image": "https://mdumair.corecloudops.com/portrait.webp",
         "email": "md.umair7335@gmail.com",
@@ -108,6 +96,7 @@
           <a href="#work">Work</a>
           <a href="#lab">Interactive lab</a>
           <a href="#about">About</a>
+          <a href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
         </div>
         <div class="nav-actions">
           <button type="button" id="theme">Light theme</button>
@@ -119,13 +108,13 @@
     <main id="main" class="shell">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="availability"><span class="status-dot" aria-hidden="true"></span> Open to opportunities in the GCC region</p>
+          <p class="availability"><span class="status-dot" aria-hidden="true"></span> Open to DevOps, SRE and Platform Engineering roles worldwide, preferably in India or the GCC</p>
           <h1 id="hero-title"><span class="line"><span>Md Umair</span></span></h1>
           <p class="role">DevOps &amp; Cloud Engineer</p>
-          <p class="lead">I build platforms that help software ship reliably, recover gracefully and scale with confidence, across AWS, Azure, Huawei Cloud and Kubernetes.</p>
+          <p class="lead">4+ years building platforms that help software ship reliably, recover gracefully and scale with confidence, across AWS, Azure, Huawei Cloud and Kubernetes.</p>
           <div class="actions">
             <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-            <a class="button button-secondary" href="resume.pdf" download>Download résumé <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="resume.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↗</span></a>
           </div>
           <p class="hero-credential"><span aria-hidden="true">✓</span> AWS Certified Solutions Architect – Associate</p>
           <div class="hero-socials">
@@ -158,6 +147,20 @@
         <article class="stat"><strong>2 days <i>→</i> 30 min</strong><span>Tenant environment<br>provisioning</span></article>
         <article class="stat"><strong>40+ hrs</strong><span>Operational work saved<br>per month</span></article>
         <article class="stat"><strong>3×</strong><span>Deployment frequency<br>for a SaaS platform</span></article>
+      </section>
+
+      <section class="glance" aria-labelledby="glance-title">
+        <h2 id="glance-title">At a glance</h2>
+        <dl>
+          <div><dt>Preferred locations</dt><dd>India and the GCC, open worldwide</dd></div>
+          <div><dt>Notice period</dt><dd>30 days</dd></div>
+          <div><dt>Experience</dt><dd>4+ years in DevOps and software infrastructure</dd></div>
+          <div><dt>Cloud</dt><dd>AWS, Microsoft Azure, Huawei Cloud</dd></div>
+          <div><dt>Core stack</dt><dd>Kubernetes (EKS, AKS), Terraform, Argo CD, Helm, GitHub Actions, Jenkins</dd></div>
+          <div><dt>Operations</dt><dd>Prometheus, Grafana, VictoriaMetrics, incident troubleshooting</dd></div>
+          <div><dt>Certification</dt><dd>AWS Certified Solutions Architect – Associate</dd></div>
+          <div><dt>Education</dt><dd>B.Tech, Computer Science, 2022</dd></div>
+        </dl>
       </section>
 
       <section id="work" class="section" aria-labelledby="work-title">
@@ -210,6 +213,7 @@
             <p class="eyebrow">Open source <span>/</span> Reliability</p>
             <h3>node-watchdog</h3>
             <p class="project-summary">A Kubernetes reliability tool that automates recovery from NotReady nodes and cleans up orphaned VolumeAttachments on Amazon EKS.</p>
+            <p class="project-role"><strong>My role:</strong> developed it and deployed it on production Amazon EKS.</p>
             <details>
               <summary>Engineering decisions</summary>
               <p>Runs as a Kubernetes CronJob and handles repeatable node recovery tasks to reduce manual intervention.</p>
@@ -220,12 +224,13 @@
 
           <article data-kind="cloud" class="project">
             <div class="scene scene-pods" aria-hidden="true">
-              <div class="pod-grid"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i></div>
+              <div class="pod-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
               <p class="scene-note">19 services, rolled out through Argo CD</p>
             </div>
             <p class="eyebrow">Case study <span>/</span> AWS</p>
             <h3>Oasis crypto exchange</h3>
             <p class="project-summary">A production Kubernetes platform running 19 microservices across QA, Staging and Production environments.</p>
+            <p class="project-role"><strong>My role:</strong> architected and operated the Kubernetes platform.</p>
             <details>
               <summary>Engineering decisions</summary>
               <p>Argo CD and Helm for consistent GitOps releases, KEDA for event-driven scaling, Istio traffic management and service-to-service mTLS, plus Kafka with Strimzi.</p>
@@ -236,12 +241,13 @@
 
           <article data-kind="cloud" class="project">
             <div class="scene scene-tenant" aria-hidden="true">
-              <ol><li style="--i:0">Namespace</li><li style="--i:1">Helm release</li><li style="--i:2">Ingress</li><li style="--i:3">Tenant DNS</li></ol>
+              <ol><li>Namespace</li><li>Helm release</li><li>Ingress</li><li>Tenant DNS</li></ol>
               <p class="scene-note">New tenant ready in 30 minutes instead of 2 days</p>
             </div>
             <p class="eyebrow">Case study <span>/</span> Azure</p>
             <h3>Libertum multi-tenant SaaS</h3>
             <p class="project-summary">Automated tenant provisioning for 20+ SaaS customers on Azure Kubernetes Service, cutting setup time from 2 days to 30 minutes.</p>
+            <p class="project-role"><strong>My role:</strong> architected the multi-tenant infrastructure on AKS.</p>
             <details>
               <summary>Engineering decisions</summary>
               <p>Terraform and Helm provision tenant namespaces and ingress; Cloudflare API integration automates DNS and subdomains. GitHub Actions validates and deploys changes with Azure Key Vault integration.</p>
@@ -322,12 +328,15 @@
               <li>Reduced deployment lead time by 30% with Terraform-managed infrastructure across AWS, Azure and hybrid Kubernetes.</li>
               <li>Doubled feature delivery speed through Jenkins and GitHub Actions CI/CD pipelines.</li>
               <li>Automated non-production scheduling with AWS Lambda and EventBridge to reduce unnecessary compute spend.</li>
+              <li>Manage production workloads on Amazon EKS with Helm, Argo CD and Karpenter, and on-premises clusters with least-privilege RBAC.</li>
+              <li>Investigate production incidents with Prometheus, VictoriaMetrics, Grafana, Vector and VictoriaLogs.</li>
             </ul>
             <p><strong>Arcis AI India Pvt. Ltd.</strong><span>Junior Software Infrastructure Engineer · June 2022 – January 2024</span></p>
             <ul>
               <li>Automated 50+ repetitive Linux administration tasks with Bash and Python, saving 40+ hours per month.</li>
               <li>Containerized 10+ legacy monolithic applications with Docker.</li>
               <li>Reduced build failure rates by 25% by optimizing Jenkins and GoCD pipelines.</li>
+              <li>Resolved 30+ Tier 2 production incidents per month.</li>
             </ul>
             <p><strong>B.Tech, Computer Science</strong><span>RGPV · May 2022 · CGPA 8.65/10</span></p>
           </div>
@@ -336,12 +345,12 @@
 
       <section id="contact" class="section contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Hiring?</h2>
-        <p>Contact me about DevOps, Cloud, SRE or Platform Engineering roles in the GCC region.</p>
+        <p>Contact me about DevOps, Cloud, SRE or Platform Engineering roles. I prefer India and the GCC, and I’m open to opportunities worldwide. My notice period is 30 days.</p>
         <a class="contact-email" href="mailto:md.umair7335@gmail.com">md.umair7335@gmail.com</a>
         <div class="actions">
           <a class="button button-primary" href="mailto:md.umair7335@gmail.com?subject=Role%20opportunity">Email me about a role</a>
           <button type="button" class="button button-secondary" id="copy-email">Copy email</button>
-          <a class="button button-secondary" href="resume.pdf" download>Download résumé</a>
+          <a class="button button-secondary" href="resume.pdf" download="Md-Umair-DevOps-Engineer-Resume.pdf">Download résumé</a>
           <a class="button button-secondary" href="https://www.linkedin.com/in/mdumair-devops/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
           <a class="button button-secondary" href="https://github.com/umairmd385/" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
         </div>

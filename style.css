@@ -1410,6 +1410,34 @@ h1 {
   animation: recover 3s both;
 }
 
+/* Stagger order for the scene animations. */
+.pod-grid i,
+.scene li {
+  --i: 0;
+}
+
+.pod-grid i:nth-child(2) { --i: 1; }
+.pod-grid i:nth-child(3) { --i: 2; }
+.pod-grid i:nth-child(4) { --i: 3; }
+.pod-grid i:nth-child(5) { --i: 4; }
+.pod-grid i:nth-child(6) { --i: 5; }
+.pod-grid i:nth-child(7) { --i: 6; }
+.pod-grid i:nth-child(8) { --i: 7; }
+.pod-grid i:nth-child(9) { --i: 8; }
+.pod-grid i:nth-child(10) { --i: 9; }
+.pod-grid i:nth-child(11) { --i: 10; }
+.pod-grid i:nth-child(12) { --i: 11; }
+.pod-grid i:nth-child(13) { --i: 12; }
+.pod-grid i:nth-child(14) { --i: 13; }
+.pod-grid i:nth-child(15) { --i: 14; }
+.pod-grid i:nth-child(16) { --i: 15; }
+.pod-grid i:nth-child(17) { --i: 16; }
+.pod-grid i:nth-child(18) { --i: 17; }
+.pod-grid i:nth-child(19) { --i: 18; }
+.scene li:nth-child(2) { --i: 1; }
+.scene li:nth-child(3) { --i: 2; }
+.scene li:nth-child(4) { --i: 3; }
+
 .playing .pod-grid i,
 .project:hover .pod-grid i {
   animation: roll 700ms calc(var(--i) * 110ms) both;
@@ -1635,6 +1663,44 @@ h1 {
   min-height: 1.7em;
   margin: 14px 0 0;
   font-weight: 600;
+}
+
+/* At a glance: the facts a recruiter screens for */
+.glance {
+  padding: 32px 0 8px;
+}
+
+.glance h2 {
+  margin-bottom: 18px;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.glance dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  column-gap: 32px;
+  margin: 0;
+}
+
+.glance dl div {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+.glance dt {
+  color: var(--quiet);
+  font-size: 0.8125rem;
+}
+
+.glance dd {
+  margin: 4px 0 0;
+  font-weight: 600;
+}
+
+.project-role {
+  margin: 0 0 16px;
+  font-size: 0.9375rem;
 }
 
 @media (max-width: 1040px) {

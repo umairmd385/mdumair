@@ -32,11 +32,21 @@ Or start the included Compose service with `docker compose up --build`; it is av
 
 The live site is `https://mdumair.corecloudops.com/`, hosted on Vercel from the `main` branch of `umairmd385/mdumair`. Pushing to `main` is expected to redeploy it.
 
-- Web Analytics must stay enabled in the Vercel project. `index.html` loads `/_vercel/insights/script.js`.
+- Web Analytics must stay enabled in the Vercel project. `analytics.js` loads `/_vercel/insights/script.js`.
 - To use another address, replace `https://mdumair.corecloudops.com/` in `index.html`, `robots.txt` and `sitemap.xml`.
+
+## Content security policy
+
+`vercel.json` and `nginx.conf` send the same Content-Security-Policy header. Keep the two in step.
+
+- Put scripts and styles in files. Inline `<script>`, `<style>` and `style="..."` are blocked.
+- `404.html` is the exception: its inline script and style are allowed by SHA-256 hash. After editing either block, update the hash in both configuration files.
+- A new external service (font, image, script or API) must be added to the policy.
+
+Hosts that ignore these files, such as GitHub Pages, serve the site without the policy.
 
 ## Other static hosts
 
-Publish `index.html`, `404.html`, `style.css`, `app.js`, `infra.js`, `portrait.webp`, `resume.pdf`, `favicon.svg`, `apple-touch-icon.png`, `og-image.png`, `robots.txt` and `sitemap.xml`. Google Fonts load when online, with local system-font fallbacks.
+Publish `index.html`, `404.html`, `style.css`, `app.js`, `infra.js`, `theme.js`, `analytics.js`, `portrait.webp`, `resume.pdf`, `favicon.svg`, `apple-touch-icon.png`, `og-image.png`, `robots.txt` and `sitemap.xml`. Google Fonts load when online, with local system-font fallbacks.
 
 Before publishing, review the résumé's personal contact details (the PDF is published as it is) and project confidentiality. Certification wording on the site says RHCE and RHCSA were previously certified; keep it consistent with the résumé.
