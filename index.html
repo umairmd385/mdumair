@@ -67,6 +67,37 @@
         ]
       }
     </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "Docker Secret Operator",
+            "description": "A Docker CLI plugin for runtime secret injection and automated rotation in Docker Compose.",
+            "codeRepository": "https://github.com/docker-secret-operator/dso",
+            "url": "https://dso.corecloudops.com",
+            "programmingLanguage": "Go",
+            "author": {
+              "@type": "Person",
+              "name": "Md Umair",
+              "url": "https://mdumair.corecloudops.com/"
+            }
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "node-watchdog",
+            "description": "A Kubernetes reliability tool that automates recovery from NotReady nodes on Amazon EKS.",
+            "codeRepository": "https://github.com/umairmd385/nodewatchdog",
+            "author": {
+              "@type": "Person",
+              "name": "Md Umair",
+              "url": "https://mdumair.corecloudops.com/"
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -149,15 +180,22 @@
                 <div class="box green">New container<small>healthy</small></div>
               </div>
             </div>
-            <p class="eyebrow">Open source <span>/</span> Security</p>
-            <h3>Docker Secret Operator</h3>
-            <p class="project-summary">A Docker CLI plugin for runtime secret injection and automated rotation in Docker Compose — no Kubernetes required.</p>
-            <details>
-              <summary>Engineering decisions</summary>
-              <p>Blue-green container replacement, file and environment-variable delivery, log redaction, access controls and crash recovery. Integrates AWS Secrets Manager, Azure Key Vault, HashiCorp Vault and an AES-256-GCM encrypted local store.</p>
-            </details>
-            <a class="project-link" href="https://github.com/docker-secret-operator/dso" target="_blank" rel="noopener noreferrer">Explore source <span aria-hidden="true">↗</span></a>
-            <div class="tags"><span>Go</span><span>Docker Compose</span><span>Secrets</span><span>Security</span></div>
+            <div class="featured-body">
+              <p class="featured-note">Flagship open-source project, created and maintained by me</p>
+              <h3>Docker Secret Operator</h3>
+              <p class="project-summary">A Docker CLI plugin, written in Go, for runtime secret injection and automated rotation in Docker Compose. No Kubernetes required.</p>
+              <ul class="features">
+                <li><strong>Rotation</strong> by blue-green container replacement</li>
+                <li><strong>Providers:</strong> AWS Secrets Manager, Azure Key Vault, HashiCorp Vault and an AES-256-GCM encrypted local store</li>
+                <li><strong>Delivery</strong> as files or environment variables</li>
+                <li><strong>Safeguards:</strong> log redaction, access controls and crash recovery</li>
+              </ul>
+              <div class="featured-links">
+                <a class="button button-primary" href="https://dso.corecloudops.com" target="_blank" rel="noopener noreferrer">Visit the DSO website <span aria-hidden="true">↗</span></a>
+                <a class="button button-secondary" href="https://github.com/docker-secret-operator/dso" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="tags"><span>Go</span><span>Docker Compose</span><span>Secrets</span><span>Security</span></div>
+            </div>
           </article>
 
           <article data-kind="oss" class="project">
@@ -271,11 +309,11 @@
           </div>
           <div class="detail-block">
             <h3>Reliability &amp; observability</h3>
-            <p class="tags"><span>Prometheus</span><span>Grafana</span><span>VictoriaMetrics</span><span>Karpenter</span><span>KEDA</span><span>Istio</span></p>
+            <p class="tags"><span>Prometheus</span><span>Grafana</span><span>VictoriaMetrics</span><span>Karpenter</span><span>KEDA</span><span>Istio</span><span>Envoy Gateway</span><span>Linkerd</span></p>
           </div>
           <div class="detail-block">
             <h3>Data, security &amp; automation</h3>
-            <p class="tags"><span>Kafka</span><span>PostgreSQL</span><span>Redis</span><span>RBAC</span><span>mTLS</span><span>Bash</span></p>
+            <p class="tags"><span>Kafka</span><span>PostgreSQL</span><span>Redis</span><span>RBAC</span><span>mTLS</span><span>Bash</span><span>Go</span><span>Python</span></p>
           </div>
           <div class="journey">
             <h3>Experience &amp; education</h3>
