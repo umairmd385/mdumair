@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en" data-theme="midnight">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1017">
+    <meta name="description" content="Md Umair — DevOps and Cloud Engineer working across AWS, Azure, Huawei Cloud, Kubernetes, Terraform and GitOps.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Md Umair | DevOps &amp; Cloud Engineer">
+    <meta property="og:description" content="Cloud platforms, Kubernetes reliability and open-source infrastructure tools by Md Umair.">
+    <meta property="og:url" content="https://umairmd385.github.io/">
+    <meta property="og:site_name" content="Md Umair">
+    <meta property="og:image" content="https://umairmd385.github.io/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Md Umair, DevOps and Cloud Engineer">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://umairmd385.github.io/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <title>Md Umair | DevOps &amp; Cloud Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved !== 'midnight' && saved !== 'arctic') saved = window.matchMedia('(prefers-color-scheme: light)').matches ? 'arctic' : 'midnight';
+        document.documentElement.dataset.theme = saved;
+      } catch (error) {}
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <script src="infra.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Md Umair",
+        "jobTitle": "DevOps & Cloud Engineer",
+        "url": "https://umairmd385.github.io/",
+        "image": "https://umairmd385.github.io/portrait.webp",
+        "email": "md.umair7335@gmail.com",
+        "sameAs": [
+          "https://www.linkedin.com/in/mdumair-devops/",
+          "https://github.com/umairmd385/"
+        ],
+        "knowsAbout": [
+          "DevOps",
+          "AWS",
+          "Microsoft Azure",
+          "Huawei Cloud",
+          "Kubernetes",
+          "Terraform",
+          "GitOps",
+          "Site Reliability Engineering"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="shell nav" aria-label="Main navigation">
+        <a class="brand" href="#main"><strong>Md Umair</strong><small>DevOps &amp; Cloud Engineer</small></a>
+        <div class="navlinks">
+          <a href="#work">Work</a>
+          <a href="#lab">Interactive lab</a>
+          <a href="#about">About</a>
+        </div>
+        <div class="nav-actions">
+          <button type="button" id="theme">Light theme</button>
+          <a class="button button-primary nav-contact" href="#contact">Contact me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="availability"><span class="status-dot" aria-hidden="true"></span> Open to opportunities in the GCC region</p>
+          <h1 id="hero-title"><span class="line"><span>Md Umair</span></span></h1>
+          <p class="role">DevOps &amp; Cloud Engineer</p>
+          <p class="lead">I build platforms that help software ship reliably, recover gracefully and scale with confidence, across AWS, Azure, Huawei Cloud and Kubernetes.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="resume.pdf" download>Download résumé <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-credential"><span aria-hidden="true">✓</span> AWS Certified Solutions Architect – Associate</p>
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/mdumair-devops/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/umairmd385/" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure id="infra" class="infra" hidden>
+          <div class="infra-controls">
+            <div class="infra-events" role="group" aria-label="Trigger an event">
+              <button type="button" data-event="spike" aria-pressed="false">Spike traffic</button>
+              <button type="button" data-event="failure" aria-pressed="false">Fail a node</button>
+              <button type="button" data-event="release" aria-pressed="false">Ship a release</button>
+            </div>
+            <button type="button" id="infra-pause">Pause</button>
+          </div>
+          <p id="infra-log" class="infra-log" aria-live="off">A live platform, simulated. Events play on their own, or pick one.</p>
+          <div class="infra-stage"></div>
+          <dl class="infra-readouts">
+            <div><dt>Nodes ready</dt><dd data-readout="nodes"></dd></div>
+            <div><dt>Pods ready</dt><dd data-readout="pods"></dd></div>
+            <div><dt>Release</dt><dd data-readout="release"></dd></div>
+          </dl>
+          <figcaption>Illustrative simulation using tools from my work. It is not live data or any employer’s or client’s production topology.</figcaption>
+        </figure>
+      </section>
+
+      <section id="highlights" class="stats" aria-label="Selected engineering outcomes">
+        <article class="stat"><strong>19</strong><span>Production microservices<br>on Amazon EKS</span></article>
+        <article class="stat"><strong>2 days <i>→</i> 30 min</strong><span>Tenant environment<br>provisioning</span></article>
+        <article class="stat"><strong>40+ hrs</strong><span>Operational work saved<br>per month</span></article>
+        <article class="stat"><strong>3×</strong><span>Deployment frequency<br>for a SaaS platform</span></article>
+      </section>
+
+      <section id="work" class="section" aria-labelledby="work-title">
+        <div class="section-intro">
+          <p class="eyebrow"><span>01</span> / Selected work</p>
+          <h2 id="work-title">Problems worth<br>solving.</h2>
+          <p class="muted">Open-source reliability tools and production platforms. Explore the engineering decisions behind the work.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true" aria-controls="projects">All work</button>
+          <button type="button" data-filter="oss" aria-pressed="false" aria-controls="projects">Open source</button>
+          <button type="button" data-filter="cloud" aria-pressed="false" aria-controls="projects">Cloud platforms</button>
+        </div>
+        <div id="projects" class="projects">
+          <article data-kind="oss" class="project project-featured">
+            <div class="scene scene-secret" aria-hidden="true">
+              <div class="scene-key"><span>Secret</span><b class="swap"><i>v1</i><i>v2</i></b></div>
+              <div class="scene-row">
+                <div class="box blue">Old container<small>drains</small></div>
+                <div class="box green">New container<small>healthy</small></div>
+              </div>
+            </div>
+            <p class="eyebrow">Open source <span>/</span> Security</p>
+            <h3>Docker Secret Operator</h3>
+            <p class="project-summary">A Docker CLI plugin for runtime secret injection and automated rotation in Docker Compose — no Kubernetes required.</p>
+            <details>
+              <summary>Engineering decisions</summary>
+              <p>Blue-green container replacement, file and environment-variable delivery, log redaction, access controls and crash recovery. Integrates AWS Secrets Manager, Azure Key Vault, HashiCorp Vault and an AES-256-GCM encrypted local store.</p>
+            </details>
+            <a class="project-link" href="https://github.com/docker-secret-operator/dso" target="_blank" rel="noopener noreferrer">Explore source <span aria-hidden="true">↗</span></a>
+            <div class="tags"><span>Go</span><span>Docker Compose</span><span>Secrets</span><span>Security</span></div>
+          </article>
+
+          <article data-kind="oss" class="project">
+            <div class="scene scene-nodes" aria-hidden="true">
+              <div class="scene-row">
+                <div class="box">node-1<small>Ready</small></div>
+                <div class="box sick">node-2<small class="swap"><i>NotReady</i><i>Replaced</i></small></div>
+                <div class="box">node-3<small>Ready</small></div>
+              </div>
+              <p class="scene-note">node-watchdog recovers the node and cleans up its volumes</p>
+            </div>
+            <p class="eyebrow">Open source <span>/</span> Reliability</p>
+            <h3>node-watchdog</h3>
+            <p class="project-summary">A Kubernetes reliability tool that automates recovery from NotReady nodes and cleans up orphaned VolumeAttachments on Amazon EKS.</p>
+            <details>
+              <summary>Engineering decisions</summary>
+              <p>Runs as a Kubernetes CronJob and handles repeatable node recovery tasks to reduce manual intervention.</p>
+            </details>
+            <a class="project-link" href="https://github.com/umairmd385/nodewatchdog" target="_blank" rel="noopener noreferrer">Explore source <span aria-hidden="true">↗</span></a>
+            <div class="tags"><span>AWS EKS</span><span>Kubernetes</span><span>Automation</span></div>
+          </article>
+
+          <article data-kind="cloud" class="project">
+            <div class="scene scene-pods" aria-hidden="true">
+              <div class="pod-grid"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i></div>
+              <p class="scene-note">19 services, rolled out through Argo CD</p>
+            </div>
+            <p class="eyebrow">Case study <span>/</span> AWS</p>
+            <h3>Oasis crypto exchange</h3>
+            <p class="project-summary">A production Kubernetes platform running 19 microservices across QA, Staging and Production environments.</p>
+            <details>
+              <summary>Engineering decisions</summary>
+              <p>Argo CD and Helm for consistent GitOps releases, KEDA for event-driven scaling, Istio traffic management and service-to-service mTLS, plus Kafka with Strimzi.</p>
+            </details>
+            <a class="project-link" href="#main">See the platform simulation <span aria-hidden="true">↑</span></a>
+            <div class="tags"><span>AWS EKS</span><span>Argo CD</span><span>Istio</span><span>Kafka</span></div>
+          </article>
+
+          <article data-kind="cloud" class="project">
+            <div class="scene scene-tenant" aria-hidden="true">
+              <ol><li style="--i:0">Namespace</li><li style="--i:1">Helm release</li><li style="--i:2">Ingress</li><li style="--i:3">Tenant DNS</li></ol>
+              <p class="scene-note">New tenant ready in 30 minutes instead of 2 days</p>
+            </div>
+            <p class="eyebrow">Case study <span>/</span> Azure</p>
+            <h3>Libertum multi-tenant SaaS</h3>
+            <p class="project-summary">Automated tenant provisioning for 20+ SaaS customers on Azure Kubernetes Service, cutting setup time from 2 days to 30 minutes.</p>
+            <details>
+              <summary>Engineering decisions</summary>
+              <p>Terraform and Helm provision tenant namespaces and ingress; Cloudflare API integration automates DNS and subdomains. GitHub Actions validates and deploys changes with Azure Key Vault integration.</p>
+            </details>
+            <div class="project-outcome"><strong>3×</strong><span>deployment frequency</span></div>
+            <div class="tags"><span>Azure AKS</span><span>Terraform</span><span>Helm</span><span>Cloudflare</span></div>
+          </article>
+        </div>
+        <p class="disclaimer">Project descriptions summarize résumé experience; architecture drawings are illustrative, not production configurations.</p>
+      </section>
+
+      <section id="lab" class="section" aria-labelledby="lab-title">
+        <div class="section-intro">
+          <p class="eyebrow"><span>02</span> / Interactive lab</p>
+          <h2 id="lab-title">Follow the<br>engineering flow.</h2>
+          <p class="muted">Step through request routing, GitOps delivery and secret rotation, or ask the terminal about my work.</p>
+        </div>
+        <div class="lab">
+          <div class="labtop">
+            <label for="scenario">Scenario
+              <select id="scenario">
+                <option value="traffic">Request routing</option>
+                <option value="delivery">GitOps delivery</option>
+                <option value="secrets">Secret rotation</option>
+              </select>
+            </label>
+            <button type="button" id="run">Run simulation <span aria-hidden="true">▶</span></button>
+          </div>
+          <div id="diagram" class="diagram" role="group" aria-label="Architecture stages"></div>
+          <p id="explain" class="explanation" aria-live="polite"></p>
+          <p class="small muted">Illustrative flow only. This is not a live system or a production topology.</p>
+        </div>
+        <div class="terminal" aria-label="Interactive portfolio terminal">
+          <div class="terminalbar"><span class="terminal-lights" aria-hidden="true">● ● ●</span><span>umair@portfolio:~</span><span class="terminal-caption">fixed commands · no shell access</span></div>
+          <div id="output" role="log" aria-live="polite">Welcome. Type <code>help</code> to explore.</div>
+          <form id="command">
+            <label for="cmd">$</label>
+            <input id="cmd" name="command" autocomplete="off" placeholder="help" maxlength="80" aria-label="Portfolio terminal command">
+            <button type="submit">Run</button>
+          </form>
+          <div class="quick" aria-label="Quick commands">
+            <button type="button" data-command="skills">skills</button>
+            <button type="button" data-command="projects">projects</button>
+            <button type="button" data-command="contact">contact</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="about-copy">
+          <p class="eyebrow"><span>03</span> / The engineer</p>
+          <h2>Build.<br>Observe.<br><em>Improve.</em></h2>
+          <p>I’m a DevOps &amp; Cloud Engineer with 4+ years of experience automating, securing and operating infrastructure across AWS, Microsoft Azure and hybrid Kubernetes environments. I enjoy turning repetitive operations into software and making systems easier to understand and recover.</p>
+          <p class="credential-note">AWS Certified Solutions Architect – Associate <span>·</span> RHCE and RHCSA previously certified</p>
+          <img class="portrait" src="portrait.webp" alt="Professional portrait of Md Umair" width="720" height="788" loading="lazy">
+        </div>
+        <div class="about-details">
+          <div class="detail-block">
+            <h3>Cloud &amp; infrastructure</h3>
+            <p class="tags"><span>AWS</span><span>Azure</span><span>Huawei Cloud</span><span>Terraform</span><span>Linux</span></p>
+          </div>
+          <div class="detail-block">
+            <h3>Containers &amp; delivery</h3>
+            <p class="tags"><span>Kubernetes</span><span>EKS</span><span>AKS</span><span>Docker</span><span>Helm</span><span>Argo CD</span><span>Jenkins</span><span>GitHub Actions</span><span>GitLab CI/CD</span></p>
+          </div>
+          <div class="detail-block">
+            <h3>Reliability &amp; observability</h3>
+            <p class="tags"><span>Karpenter</span><span>KEDA</span><span>Istio</span><span>Envoy Gateway</span><span>Prometheus</span><span>VictoriaMetrics</span><span>Grafana</span><span>VictoriaLogs</span><span>Vector</span><span>Loki</span><span>Jaeger</span></p>
+          </div>
+          <div class="detail-block">
+            <h3>Data, security &amp; automation</h3>
+            <p class="tags"><span>Kafka</span><span>RabbitMQ</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>RBAC</span><span>mTLS</span><span>Bash</span><span>SQL</span><span>YAML</span></p>
+          </div>
+          <div class="journey">
+            <h3>Experience &amp; education</h3>
+            <p><strong>Antier Solutions Pvt. Ltd.</strong><span>DevOps Engineer · May 2024 – Present</span></p>
+            <ul>
+              <li>Reduced deployment lead time by 30% with Terraform-managed infrastructure across AWS, Azure and hybrid Kubernetes.</li>
+              <li>Doubled feature delivery speed through Jenkins and GitHub Actions CI/CD pipelines.</li>
+              <li>Automated non-production scheduling with AWS Lambda and EventBridge to reduce unnecessary compute spend.</li>
+            </ul>
+            <p><strong>Arcis AI India Pvt. Ltd.</strong><span>Junior Software Infrastructure Engineer · June 2022 – January 2024</span></p>
+            <ul>
+              <li>Automated 50+ repetitive Linux administration tasks with Bash and Python, saving 40+ hours per month.</li>
+              <li>Containerized 10+ legacy monolithic applications with Docker.</li>
+              <li>Reduced build failure rates by 25% by optimizing Jenkins and GoCD pipelines.</li>
+            </ul>
+            <p><strong>B.Tech, Computer Science</strong><span>RGPV · May 2022 · CGPA 8.65/10</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Say hello.</h2>
+        <p>Open to DevOps, Cloud, SRE and Platform Engineering opportunities in the GCC region.</p>
+        <a class="contact-email" href="mailto:md.umair7335@gmail.com">md.umair7335@gmail.com</a>
+        <div class="actions">
+          <button type="button" class="button button-primary" id="copy-email">Copy email</button>
+          <a class="button button-secondary" href="resume.pdf" download>Download résumé</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/mdumair-devops/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://github.com/umairmd385/" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <p id="copy-status" role="status"></p>
+      </section>
+    </main>
+
+    <footer class="shell footer">
+      <p>MD UMAIR <span>/</span> DEVOPS &amp; CLOUD ENGINEERING</p>
+      <a href="#main">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

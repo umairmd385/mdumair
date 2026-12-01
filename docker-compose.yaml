@@ -1,0 +1,7 @@
+services:
+  my-portfolio:
+    container_name: md-umair-portfolio
+    build: .
+    ports:
+      - "1980:80"
+    

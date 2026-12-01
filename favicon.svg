@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#0b1017"/>
+  <text x="29" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#f0f3ee">MU</text>
+  <path d="M53 18 L47 46" stroke="#c1f36b" stroke-width="4"/>
+</svg>

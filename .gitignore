@@ -1,0 +1,29 @@
+# Local AI tool data
+.claude/
+.claude-flow/
+.swarm/
+.superpowers/
+graphify-out/
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets and keys
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Logs, temporary files and dependencies
+*.log
+*.tmp
+*.bak
+node_modules/
